@@ -9,7 +9,8 @@
 
 [[https://raw.githubusercontent.com/sp-axio/axio-builder-binaries/master/mediawiki/images/arduino_ide_preferences.png]]
 
-* Copy this URL(https://raw.githubusercontent.com/sp-axio/axio-builder-binaries/master/package_axio_index.json) and paste to 'Additional Boards Manager URLs:'.
+* Copy following URL and paste to 'Additional Boards Manager URLs:'.
+*: <pre> https://raw.githubusercontent.com/sp-axio/axio-builder-binaries/master/package_axio_index.json </pre>
 
 == Install Axio Builder Package ==
 
